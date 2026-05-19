@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张书扬 · 作品</title>
+<style>
+  :root {
+    --bg: #fafaf8;
+    --text: #2c2c2c;
+    --muted: #787878;
+    --accent: #8b4513;
+    --border: #e0ddd8;
+    --card-bg: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "宋体", Georgia, serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 80px 24px 60px;
+  }
+
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+
+  /* Divider */
+  .divider {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    margin: 28px auto;
+    opacity: 0.5;
+  }
+
+  /* Work cards */
+  .work {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 36px 32px;
+    margin-bottom: 28px;
+    transition: box-shadow 0.2s;
+  }
+
+  .work:hover {
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  }
+
+  .work-type {
+    display: inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 2px 10px;
+    margin-bottom: 16px;
+    opacity: 0.7;
+  }
+
+  .work h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  .work .meta {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  .work .desc {
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: #444;
+  }
+
+  .work .desc p {
+    margin-bottom: 10px;
+  }
+
+  .work .desc p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Contact */
+  .contact {
+    text-align: center;
+    margin-top: 52px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent);
+  }
+
+  .contact a:hover {
+    border-bottom-style: solid;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.75rem;
+    color: #bbb;
+    letter-spacing: 0.04em;
+  }
+
+  @media (max-width: 600px) {
+    .container { padding: 48px 16px 40px; }
+    .work { padding: 24px 20px; }
+    h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>张书扬</h1>
+    <p class="subtitle">北京大学 · 经济学院 &amp; 中国语言文学系（双学位）</p>
+    <div class="divider"></div>
+    <p class="subtitle">小说 &amp; 诗歌创作</p>
+  </header>
+
+  <!-- 小说 -->
+  <div class="work">
+    <span class="work-type">小说</span>
+    <h2>荣誉谋杀</h2>
+    <p class="meta">约 11,000 字 · 投稿北京大学中文系第十届王默人小说创作奖（评审中）</p>
+    <div class="desc">
+      <p>一部以家庭伦理与社会规训为背景的中篇虚构作品。通过多线叙事与限知视角的交替运用，在看似平静的日常场景中逐步铺设悬念，最终以"荣誉"之名引爆人物关系的深层裂变。</p>
+      <p>写作中着重探索了&quot;不可靠叙述者&quot;技巧——让读者在信任与怀疑之间反复摇摆，使文本在不同阅读阶段呈现迥异的解读可能。同时注重对话的潜台词设计，使每个场景在推进叙事的同时承载人物心理的暗流。</p>
+    </div>
+  </div>
+
+  <!-- 诗歌 -->
+  <div class="work">
+    <span class="work-type">诗歌</span>
+    <h2>四个人的除夕</h2>
+    <p class="meta">收录于风入松书店《我们的诗》作品集</p>
+    <div class="desc">
+      <p>以除夕夜的家庭场景为叙事框架，用克制而精准的意象语言，捕捉代际之间未被言说的情感暗涌。在有限的诗行中构建出多声部的情感空间——围坐的团圆表象之下，是各自心事与时代切片的交错投影。</p>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact">
+    <p>如需阅读完整作品，请通过以下方式联系：</p>
+    <p style="margin-top:6px;">
+      <a href="mailto:shuyangzcn@gmail.com">shuyangzcn@gmail.com</a>
+    </p>
+  </div>
+
+  <footer>
+    &copy; 2026 张书扬
+  </footer>
+
+</div>
+
+</body>
+</html>
